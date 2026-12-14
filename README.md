@@ -31,16 +31,18 @@ Independently designed and developed over nine months, Siemo integrates computat
 
 | Project | Engineering Domain | Technology |
 |---|---|---|
-| RISC-V Processor | Computer Architecture | Verilog HDL |
-| Dedicated Neural Network Hardware | Digital Hardware & AI | Verilog HDL |
-| Multistage Amplifier | Analog Electronics | PSpice |
-| Cancer Cell Detection | Artificial Intelligence | Python |
+| [RISC-V Processor](https://github.com/hengn85/riscv-processor) | Computer Architecture | Verilog HDL |
+| [Leaky Integrate-and-Fire Neuron Hardware](https://github.com/hengn85/lif-neuron-hardware) | Digital Hardware & AI | Verilog HDL |
+| [Resource-Shared 16-bit ALU](https://github.com/hengn85/16-bit-alu) | Digital Systems | Verilog HDL |
+| [Radix-4 Booth Multiplier](https://github.com/hengn85/radix4-booth-multiplier) | Digital Systems | SystemVerilog |
+| [Multistage BJT Amplifier](https://github.com/hengn85/electronics/tree/main/multistage-bjt-amplifier) | Analog Electronics | PSpice |
+| [Blood Cell Image Classification](https://github.com/hengn85/blood-cell-classification) | Deep Learning | Python, PyTorch |
 | Restaurant Management System | Software Engineering | C++ |
 | Stardew Valley Game Implementation | Object-Oriented Programming | C++ |
 | License Plate Recognition | Signal & Image Processing | MATLAB |
 | Text Processing | Computational Methods | MATLAB |
 
-Project repositories and technical documentation are being prepared for publication.
+Linked projects are published; additional projects and technical documentation are being prepared.
 
 ## Technical Expertise
 
@@ -56,7 +58,7 @@ Project repositories and technical documentation are being prepared for publicat
 
 ## Engineering Repositories
 
-A collection of engineering implementations, computational experiments, and academic projects organized by technical domain. Source code and documentation are being prepared for publication.
+A collection of engineering implementations, computational experiments, and academic projects organized by technical domain. Publication and documentation status varies by repository.
 
 | Domain | Repository |
 |---|---|
