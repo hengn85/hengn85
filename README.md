@@ -62,7 +62,7 @@ A collection of engineering implementations, computational experiments, and acad
 |---|---|
 | Digital Hardware | [Digital Systems](https://github.com/hengn85/digital-systems) |
 | Processor Design | [Computer Architecture](https://github.com/hengn85/computer-architecture) |
-| Analog Circuit Design | [Analog Electronics](https://github.com/hengn85/analog-electronics) |
+| Analog Circuit Design | [Electronics](https://github.com/hengn85/electronics) |
 | Artificial Intelligence | [Artificial Intelligence](https://github.com/hengn85/artificial-intelligence) |
 | Software Development | [Advanced Programming](https://github.com/hengn85/advanced-programming) |
 | Signal Processing | [Signals and Systems](https://github.com/hengn85/signals-and-systems) |
