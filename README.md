@@ -10,22 +10,22 @@ I am particularly interested in digital hardware design, processor architecture,
 
 ## Featured Project — Siemo
 
-**An intelligent platform for electrical circuit analysis and digital system simulation.**
+**An intelligent platform for electrical circuit analysis and scientific computing.**
 
-Independently designed and developed over nine months, Siemo integrates computational engineering, hardware simulation, and interactive software within a unified web-based environment.
+Independently designed and developed over nine months, Siemo integrates computational engineering, scientific computing, and interactive software within a unified web-based environment.
 
 **Core capabilities**
 
 - Electrical circuit analysis using Modified Nodal Analysis (MNA)
 - DC, AC, transient, phasor, and Laplace-domain analysis
-- Digital logic analysis and hardware simulation
-- Verilog compilation
 - Interactive circuit design and visualization
 - Symbolic analysis and AI-assisted engineering workflows
 
 **Technology:** Python · Django · JavaScript · HTML · CSS
 
 **Live Platform:** [siemo.ir](https://siemo.ir)
+
+**Technical Showcase:** [Siemo Repository](https://github.com/hengn85/siemo)
 
 ## Selected Engineering Projects
 
@@ -85,7 +85,7 @@ A collection of engineering implementations, computational experiments, and acad
 
 **Independent Software Development**
 
-- **Siemo** — Electrical engineering and digital system simulation platform.
+- **Siemo** — Intelligent electrical circuit analysis and scientific computing platform.
 - **Raya Gostar Youtab** — Corporate website design and development.
 - **Deldoost** — B2B and retail e-commerce platform development.
 
