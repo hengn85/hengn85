@@ -60,14 +60,14 @@ A collection of engineering implementations, computational experiments, and acad
 
 | Domain | Repository |
 |---|---|
-| Digital Hardware | [Digital Systems](https://github.com/hasan-nasiri/digital-systems) |
-| Processor Design | [Computer Architecture](https://github.com/hasan-nasiri/computer-architecture) |
-| Analog Circuit Design | [Electronics](https://github.com/hasan-nasiri/electronics) |
-| Artificial Intelligence | [Artificial Intelligence](https://github.com/hasan-nasiri/artificial-intelligence) |
-| Software Development | [Advanced Programming](https://github.com/hasan-nasiri/advanced-programming) |
-| Signal Processing | [Signals and Systems](https://github.com/hasan-nasiri/signals-and-systems) |
-| Statistical Computing | [Engineering Probability and Statistics](https://github.com/hasan-nasiri/engineering-probability-and-statistics) |
-| Applied Mathematics | [Engineering Mathematics](https://github.com/hasan-nasiri/engineering-mathematics) |
+| Digital Hardware | [Digital Systems](https://github.com/hengn85/digital-systems) |
+| Processor Design | [Computer Architecture](https://github.com/hengn85/computer-architecture) |
+| Analog Circuit Design | [Analog Electronics](https://github.com/hengn85/analog-electronics) |
+| Artificial Intelligence | [Artificial Intelligence](https://github.com/hengn85/artificial-intelligence) |
+| Software Development | [Advanced Programming](https://github.com/hengn85/advanced-programming) |
+| Signal Processing | [Signals and Systems](https://github.com/hengn85/signals-and-systems) |
+| Statistical Computing | [Engineering Probability and Statistics](https://github.com/hengn85/engineering-probability-and-statistics) |
+| Applied Mathematics | [Engineering Mathematics](https://github.com/hengn85/engineering-mathematics) |
 
 ## Education & Teaching
 
@@ -96,7 +96,7 @@ A collection of engineering implementations, computational experiments, and acad
 
 ## Connect
 
-- GitHub: **hasan-nasiri**
+- GitHub: **hengn85**
 - Engineering Platform: [siemo.ir](https://siemo.ir)
 - University of Tehran
 
