@@ -2,11 +2,9 @@
 
 ## About Me
 
-I am an Electrical Engineering undergraduate at the University of Tehran, pursuing a minor in Computer Science, with a focus on digital systems, computer architecture, and software engineering.
+Electrical Engineering undergraduate at the University of Tehran, pursuing a minor in Computer Science.
 
-My work lies at the intersection of hardware and software, combining electrical engineering principles with computational methods to design and develop engineering systems.
-
-I am particularly interested in digital hardware design, processor architecture, circuit simulation, artificial intelligence, and engineering software.
+My work focuses on digital systems, computer architecture, and software engineering, combining hardware design with computational methods and practical software development.
 
 ## Featured Project — Siemo
 
@@ -40,26 +38,23 @@ Independently designed and developed over nine months, Siemo integrates computat
 | [Stochastic Queue Simulation](https://github.com/hengn85/engineering-probability-and-statistics/tree/main/03-cafe-queue-simulation) | Statistical Modeling | R |
 | [UTCook - Restaurant Management System](https://github.com/hengn85/restaurant-management-system) | Software Engineering | C++17, HTML |
 | [Stardew Valley-Inspired Farming Game (Team Project)](https://github.com/hengn85/stardew-valley-game) | Object-Oriented Programming | C++20, SFML |
-| License Plate Recognition | Signal & Image Processing | MATLAB |
-| Text Processing | Computational Methods | MATLAB |
-
-Linked projects are published; additional projects and technical documentation are being prepared.
 
 ## Technical Expertise
 
 | Domain | Technologies |
 |---|---|
-| Digital Hardware Design | Verilog HDL |
+| Digital Hardware Design | Verilog HDL, SystemVerilog |
 | Circuit Design & Simulation | Multisim, PSpice, LTspice |
 | Programming Languages | Python, C, C++, JavaScript, R |
 | Scientific Computing | MATLAB, Simulink |
+| Artificial Intelligence | PyTorch |
 | Web Engineering | Django, React, HTML, CSS |
 | Database Systems | PostgreSQL, MySQL |
 | Development Environment | Linux, Git, Docker |
 
 ## Engineering Repositories
 
-A collection of engineering implementations, computational experiments, and academic projects organized by technical domain. Publication and documentation status varies by repository.
+A collection of engineering implementations, computational experiments, and academic projects organized by technical domain.
 
 | Domain | Repository |
 |---|---|
@@ -100,7 +95,3 @@ A collection of engineering implementations, computational experiments, and acad
 - GitHub: **hengn85**
 - Engineering Platform: [siemo.ir](https://siemo.ir)
 - University of Tehran
-
----
-
-*Bridging hardware and software through engineering.*
