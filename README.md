@@ -68,9 +68,7 @@ A collection of engineering implementations, computational experiments, and acad
 | Analog Circuit Design | [Electronics](https://github.com/hengn85/electronics) |
 | Artificial Intelligence | [Artificial Intelligence](https://github.com/hengn85/artificial-intelligence) |
 | Software Development | [Advanced Programming](https://github.com/hengn85/advanced-programming) |
-| Signal Processing | [Signals and Systems](https://github.com/hengn85/signals-and-systems) |
 | Statistical Computing | [Engineering Probability and Statistics](https://github.com/hengn85/engineering-probability-and-statistics) |
-| Applied Mathematics | [Engineering Mathematics](https://github.com/hengn85/engineering-mathematics) |
 
 ## Education & Teaching
 
