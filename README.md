@@ -89,8 +89,8 @@ A collection of engineering implementations, computational experiments, and acad
 **Independent Software Development**
 
 - **Siemo** — Intelligent electrical circuit analysis and scientific computing platform.
-- **Raya Gostar Youtab** — Corporate website design and development.
-- **Deldoost** — B2B and retail e-commerce platform development.
+- **[Raya Gostar Youtab](https://github.com/hengn85/raya-gostar-youtab)** — Corporate website design and development.
+- **[Deldoost](https://github.com/hengn85/deldoost)** — B2B and retail e-commerce platform development.
 
 **IT & Technical Support**
 
