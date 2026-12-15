@@ -37,6 +37,7 @@ Independently designed and developed over nine months, Siemo integrates computat
 | [Radix-4 Booth Multiplier](https://github.com/hengn85/radix4-booth-multiplier) | Digital Systems | SystemVerilog |
 | [Multistage BJT Amplifier](https://github.com/hengn85/electronics/tree/main/multistage-bjt-amplifier) | Analog Electronics | PSpice |
 | [Blood Cell Image Classification](https://github.com/hengn85/blood-cell-classification) | Deep Learning | Python, PyTorch |
+| [Stochastic Queue Simulation](https://github.com/hengn85/engineering-probability-and-statistics/tree/main/03-cafe-queue-simulation) | Statistical Modeling | R |
 | [UTCook - Restaurant Management System](https://github.com/hengn85/restaurant-management-system) | Software Engineering | C++17, HTML |
 | [Stardew Valley-Inspired Farming Game (Team Project)](https://github.com/hengn85/stardew-valley-game) | Object-Oriented Programming | C++20, SFML |
 | License Plate Recognition | Signal & Image Processing | MATLAB |
